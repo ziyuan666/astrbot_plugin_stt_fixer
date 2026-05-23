@@ -1,0 +1,6 @@
+name: astrbot_plugin_stt_fixer
+display_name: STT修复器
+short_desc: 修复QQ语音路径+集成硅基流动免费ASR，填Key即用，容器重启不丢
+desc: 容器重启后自动修复语音转文字。自带独立STT驱动（硅基流动TeleSpeechASR），自动配置系统供应商，无需手动改核心文件。适合分享给其他AstrBot用户。
+version: "2.1.0"
+author: 言子渊的助手NONO

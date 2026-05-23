@@ -1,0 +1,38 @@
+{
+  "stt_api_key": {
+    "type": "string",
+    "description": "硅基流动 API Key",
+    "hint": "从 https://cloud.siliconflow.cn 获取",
+    "default": ""
+  },
+  "stt_model": {
+    "type": "string",
+    "description": "语音识别模型",
+    "hint": "默认TeleAI/TeleSpeechASR，免费可用",
+    "default": "TeleAI/TeleSpeechASR"
+  },
+  "stt_api_base": {
+    "type": "string",
+    "description": "API地址",
+    "hint": "硅基流动STT接口地址，一般不用改",
+    "default": "https://api.siliconflow.cn/v1/audio/transcriptions"
+  },
+  "enable_record_patch": {
+    "type": "bool",
+    "description": "启用Record路径补丁",
+    "hint": "修复QQ语音文件只有文件名无路径的问题，默认开启",
+    "default": true
+  },
+  "enable_normalize_patch": {
+    "type": "bool",
+    "description": "启用16000Hz归一化补丁",
+    "hint": "强制音频归一化以兼容硅基流动ASR，默认开启",
+    "default": true
+  },
+  "normalize_sample_rate": {
+    "type": "int",
+    "description": "归一化采样率",
+    "hint": "目标采样率Hz，硅基流动推荐16000",
+    "default": 16000
+  }
+}
